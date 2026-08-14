@@ -22,7 +22,7 @@ export function HeroSection() {
                 <div className="md:w-1/2 flex justify-center relative">
                     <div className="relative w-[300px] h-[400px] md:w-[400px] md:h-[500px] rounded-t-[100px] rounded-b-[0px] overflow-hidden shadow-2xl border-4 border-white/50 bg-background/50 flex flex-col items-center justify-center p-6 md:p-12 hover:shadow-primary/20 transition-all duration-500">
                         <img
-                            src="/logo.png"
+                            src="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/logo.png"
                             alt="Margaridas Beauty Sudoeste Logo"
                             className="w-full h-auto max-h-full object-contain opacity-90 drop-shadow-sm scale-110"
                         />

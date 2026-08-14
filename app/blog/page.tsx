@@ -10,7 +10,7 @@ const BLOG_POSTS = [
         category: "Terapia Capilar",
         color: "bg-emerald-50",
         slug: "lavagem-terapeutica",
-        image: "/Lavagem%20terap%C3%AAutica.png"
+        image: "https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica.png"
     },
     {
         id: 1,

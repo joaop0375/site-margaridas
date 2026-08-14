@@ -7,7 +7,7 @@ const BLOG_POSTS = [
         title: "Lavagem Terapêutica: Muito Além de Lavar os Cabelos",
         excerpt: "Descubra como a lavagem capilar se transforma em um verdadeiro ritual de cuidado e reconexão.",
         date: "05 Mar, 2026",
-        image: "/Lavagem%20terap%C3%AAutica.png",
+        image: "https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica.png",
         category: "Terapia Capilar",
         color: "bg-emerald-50",
         slug: "lavagem-terapeutica"

@@ -4,10 +4,10 @@ import Image from "next/image";
 
 export function ServicesSection() {
     const services = [
-        { title: "Unhas", description: "Manicure e pedicure", icon: Scissors, image: "/servico-unhas.jpg" },
+        { title: "Unhas", description: "Manicure e pedicure", icon: Scissors, image: "https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/servico-unhas.jpg" },
         { title: "Maquiagem", description: "Realce sua beleza", icon: Palette, image: "" },
-        { title: "Olhar", description: "", icon: Sparkles, image: "/servico-sobrancelha.jpg" },
-        { title: "Penteado", description: "", icon: User, image: "/servico-cabelo.jpg" },
+        { title: "Olhar", description: "", icon: Sparkles, image: "https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/servico-sobrancelha.jpg" },
+        { title: "Penteado", description: "", icon: User, image: "https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/servico-cabelo.jpg" },
     ];
 
     return (

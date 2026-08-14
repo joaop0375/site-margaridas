@@ -7,7 +7,7 @@ export function Hero() {
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/hero_bg_salon.png"
+                    src="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/hero_bg_salon.png"
                     alt="Salão de Beleza Margaridas Beauty"
                     fill
                     priority

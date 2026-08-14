@@ -28,7 +28,7 @@ export default function LavagemTerapeuticaPost() {
             <div className="w-full h-[400px] md:h-[600px] bg-muted/30 rounded-3xl mb-14 flex items-center justify-center relative overflow-hidden shadow-xl border border-border/50">
                 <div className="absolute inset-0 z-0">
                     <Image
-                        src="/Lavagem%20terap%C3%AAutica.png"
+                        src="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica.png"
                         alt="Background Blur"
                         fill
                         className="object-cover opacity-50 blur-3xl scale-125"
@@ -36,7 +36,7 @@ export default function LavagemTerapeuticaPost() {
                 </div>
                 <div className="relative z-10 w-full h-full max-w-5xl mx-auto">
                     <Image
-                        src="/Lavagem%20terap%C3%AAutica.png"
+                        src="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica.png"
                         alt="Ritual de Lavagem Capilar no Margaridas Beauty"
                         fill
                         className="object-contain"
@@ -144,9 +144,9 @@ export default function LavagemTerapeuticaPost() {
                         className="w-full h-auto max-h-[80vh] object-contain"
                         controls
                         preload="metadata"
-                        poster="/Lavagem%20terap%C3%AAutica.png"
+                        poster="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica.png"
                     >
-                        <source src="/Lavagem%20terap%C3%AAutica%20video.mp4" type="video/mp4" />
+                        <source src="https://fqgmabegiynkafivgzto.supabase.co/storage/v1/object/public/images/lavagem-terapeutica-video.mp4" type="video/mp4" />
                         Seu navegador não suporta a reprodução de vídeos.
                     </video>
                 </div>
