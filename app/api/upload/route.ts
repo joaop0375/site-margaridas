@@ -5,17 +5,19 @@ export async function POST(request: Request) {
     try {
         const formData = await request.formData();
         const file = formData.get('file') as File;
+        const folder = formData.get('folder') as string || 'portfolio';
 
         if (!file) {
             return NextResponse.json({ error: 'No file provided' }, { status: 400 });
         }
 
         const buffer = Buffer.from(await file.arrayBuffer());
-        const filename = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9.-]/g, '_')}`;
+        const safeFilename = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9.-]/g, '_')}`;
+        const filePath = folder ? `${folder}/${safeFilename}` : safeFilename;
         
         const { data, error } = await supabase.storage
             .from('images')
-            .upload(filename, buffer, {
+            .upload(filePath, buffer, {
                 contentType: file.type || 'image/jpeg',
                 upsert: true
             });
@@ -27,7 +29,7 @@ export async function POST(request: Request) {
 
         const { data: { publicUrl } } = supabase.storage
             .from('images')
-            .getPublicUrl(filename);
+            .getPublicUrl(filePath);
 
         return NextResponse.json({ url: publicUrl });
     } catch (error) {
