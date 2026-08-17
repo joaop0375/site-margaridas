@@ -53,14 +53,11 @@ export async function POST(request: Request) {
                 upsert: true
             });
             
-        if (error) {
-            console.error('Supabase upload error:', error);
-            throw error;
-        }
+        if (error) throw error;
         
         return NextResponse.json({ success: true });
-    } catch (error: any) {
+    } catch (error) {
         console.error('POST Error:', error);
-        return NextResponse.json({ error: error?.message || 'Failed to save data' }, { status: 500 });
+        return NextResponse.json({ error: 'Failed to save data' }, { status: 500 });
     }
 }
