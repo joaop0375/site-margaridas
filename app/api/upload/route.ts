@@ -1,8 +1,11 @@
 import { NextResponse } from 'next/server';
-import { supabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
     try {
+        const supabase = getSupabase();
         const formData = await request.formData();
         const file = formData.get('file') as File;
         const folder = formData.get('folder') as string || 'portfolio';
@@ -40,6 +43,7 @@ export async function POST(request: Request) {
 
 export async function DELETE(request: Request) {
     try {
+        const supabase = getSupabase();
         const { searchParams } = new URL(request.url);
         const imageUrl = searchParams.get('path');
 

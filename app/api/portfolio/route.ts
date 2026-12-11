@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { supabase } from '@/lib/supabase';
+import { getSupabase } from '@/lib/supabase';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -46,7 +46,7 @@ export async function POST(request: Request) {
         const body = await request.json();
         const jsonString = JSON.stringify(body, null, 4);
         
-        const { error } = await supabase.storage
+        const { error } = await getSupabase().storage
             .from('data')
             .upload('portfolio.json', jsonString, {
                 contentType: 'application/json',
